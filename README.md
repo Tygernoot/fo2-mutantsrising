@@ -21,6 +21,12 @@ Resolution ...
 
 One or two...
 
+## Distribution
+
+## Source scripts
+
+We will release the full scripts in due time.
+
 ## Fallout-CE compatibility
 
 Not yet verified, use at own risk.
@@ -29,4 +35,10 @@ Not yet verified, use at own risk.
 
 Link to Discord
 
+
+## History
+
+Mutants Rising has a long history.
+
+Mutants Rising is almost completely handcrafted. We have only used AI to generate voices for a few of the talking heads, where we didn't have a voice artist available.
 
