@@ -79,7 +79,7 @@ An issue crept into release v1.0.0 where a traveler in a random encounter could 
 
 To install the hotfix:
 
-- Download [hotfix_v1.0.0.zip](https://github.com/Tygernoot/fo2-mutantsrising/hotfix/hotfix_v1.0.0.zip)
+- Download [hotfix_v1.0.0.zip](https://raw.githubusercontent.com/Tygernoot/fo2-mutantsrising/main/hotfix/hotfix_v1.0.0.zip)
 - Extract `ECTRVLR.int` into `../MutantsRising/mods/mr/scripts` and overwrite the existing file
 
 ### Configure resolution
