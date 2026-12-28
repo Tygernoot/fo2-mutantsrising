@@ -25,8 +25,8 @@ The savegames between the two versions are compatible, meaning you can switch be
 
 ### Download the mod
 
-- **Download** the [latest Mutants Rising release](https://github.com/Tygernoot/fo2-mutantsrising/releases/latest).
-- **Extract** the downloaded archive into your existing Fallout 2 installation
+- **Download the [latest Mutants Rising release](https://github.com/Tygernoot/fo2-mutantsrising/releases/latest).**
+- **Extract the downloaded archive into your existing Fallout 2 installation**
 
 For example, if you have installed the game in `C:\GOG Games\Fallout 2\`, the folder structure should look as follows:
 
@@ -73,19 +73,6 @@ If you own "Fallout 2" on GoG or any other platform that only provides a Windows
 
 Alternatively, you can extract the files from the Windows GoG installer with a tool such as [innoextract](https://github.com/dscharrer/innoextract).
 
-### HOTFIX
-
-There are two fixes available:
-
-1. An issue crept into release v1.0.0 where a traveler in a random encounter could point you towards old Fallout 2 locations. This fix now points you towards the correct locations.
-2. The elevator in Groom Lake did not teleport you to the correct floor, but an empty map. This has been resolved.
-
-To install the hotfix:
-
-- Download [hotfix_v1.0.0.zip](https://raw.githubusercontent.com/Tygernoot/fo2-mutantsrising/main/hotfix/hotfix_v1.0.0.zip)
-- Extract `ECTRVLR.int` into `../MutantsRising/mods/mr/scripts` and overwrite the existing file
-- Extract `GROOMS3.int` into `../MutantsRising/mods/mr/scripts` and overwrite the existing file
-- Extract `elevator.ini` into `../MutantsRising` and overwrite the existing file
 
 ### Configure resolution
 
