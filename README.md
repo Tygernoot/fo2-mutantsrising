@@ -8,6 +8,8 @@ Mutants Rising: a fan-made Fallout 2 mod
 
 Mutants Rising is a free, game-sized total conversion mod for Fallout 2 that continues the saga of the Chosen One 20 years after the events of Fallout 2. The protagonist, an orphan in Cassidy's care, must find a way to replace Cassidy's failing heart, find the Chosen One, who disappeared several years ago, stop an army of hostile mutants and learn the truth about their real parents.
 
+Latest version: v1.0.4
+
 ## Installation
 
 Mutants Rising requires a Fallout 2 installation. The game can be bought on platforms such as GOG or Steam.
@@ -25,8 +27,8 @@ The savegames between the two versions are compatible, meaning you can switch be
 
 ### Download the mod
 
-- **Download the [latest Mutants Rising release](https://github.com/Tygernoot/fo2-mutantsrising/releases/latest).**
-- **Extract the downloaded archive into your existing Fallout 2 installation**
+- **Download** the [latest Mutants Rising release](https://github.com/Tygernoot/fo2-mutantsrising/releases/latest).
+- **Extract** the downloaded archive into your existing Fallout 2 installation
 
 For example, if you have installed the game in `C:\GOG Games\Fallout 2\`, the folder structure should look as follows:
 
@@ -131,6 +133,8 @@ The files are already preconfigured, and you should not have to change anything 
 
 Should you wish to customize further, please refer to the [sfall ddraw.ini](https://github.com/sfall-team/sfall/blob/master/artifacts/ddraw.ini) or [F2:CE configuration page](https://github.com/fallout2-ce/fallout2-ce#configuration).
 
+Baxter's and Camden's armor appearances are enabled by default. To turn off the appearance changes and Baxter's weapon animation restrictions, set `Enabled=0` under `[Options]` in `npcarmor.ini`, next to `fallout2.cfg`, and restart the game. Camden uses the same weapon animations with either setting. On an existing playthrough, unequip their armor and save before changing the setting so they load in their usual outfits.
+
 
 ## Mod Updates
 
@@ -157,3 +161,4 @@ We have a substantial list of known issues or things we would like to improve. S
 Alternatively, join the discussion through Discord or the NMA forum:
 - [Discord](https://discord.gg/mcaqxFmy8v)
 - [No Mutants Allowed](https://www.nma-fallout.com/threads/mutants-rising.220268/)
+
